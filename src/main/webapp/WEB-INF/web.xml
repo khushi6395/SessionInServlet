@@ -1,0 +1,13 @@
+       <web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         version="5.0"> 
+        <servlet>
+        <servlet-name>Form</servlet-name>
+        <servlet-class>formdata.Form</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Form</servlet-name>
+        <url-pattern>/form</url-pattern>
+    </servlet-mapping>
+    </web-app>
+    
