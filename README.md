@@ -19,7 +19,7 @@ This project is useful for understanding:
 * Java (JDK 8+)
 * Jakarta Servlet API
 * HTML
-* Apache Tomcat Server
+* Apache Tomcat 10.0.27
 * HTTP Session (`HttpSession`)
 
 ---
